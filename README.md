@@ -210,7 +210,7 @@ uv run python -m zensical build
 
 # save progress
 git add -A
-git commit -m "update"
+git commit -m "your message here"
 git push -u origin main
 ```
 
