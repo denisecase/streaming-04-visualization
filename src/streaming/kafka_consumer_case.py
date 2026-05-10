@@ -413,7 +413,7 @@ def consume_messages(
 
 
 def save_artifacts(figure: Any) -> None:
-    """Save output artifacts.
+    """Save output artifacts or note their location.
 
     NEW: Updated to include saving the live chart.
 
