@@ -1,4 +1,4 @@
-"""src/streaming/visualizations/live_visualizations_case.py.
+"""src/streaming/visualizations/live_visualizations.py.
 
 Project-specific live visualization functions used by the Kafka consumer.
 
